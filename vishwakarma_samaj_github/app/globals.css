@@ -1,0 +1,89 @@
+@import "tailwindcss";
+ 
+:root {
+  --font-marathi: 'Mukta', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Noto Sans Devanagari', 'Mukta', sans-serif;
+  --font-accent: 'Marcellus', serif;
+  
+  --bg-ivory: #FAF7F2;
+  --bg-cream: #F4EFE6;
+  --maroon-deep: #320A12;
+  --maroon-rich: #480F1B;
+  --maroon-accent: #631726;
+  --gold-antique: #C5A059;
+  --gold-light: #DFCA95;
+  --gold-muted: #9E7B38;
+  --text-charcoal: #1E1B18;
+  --text-muted: #57524E;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-marathi);
+  background-color: var(--bg-ivory);
+  color: var(--text-charcoal);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #FAF7F2;
+  color: #1E1B18;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom subtle antique gold border utilities */
+.border-gold-antique {
+  border-color: #C5A059;
+}
+
+.text-gold-antique {
+  color: #C5A059;
+}
+
+.bg-maroon-deep {
+  background-color: #320A12;
+}
+
+.bg-maroon-rich {
+  background-color: #480F1B;
+}
+
+.bg-ivory-warm {
+  background-color: #FAF7F2;
+}
+
+.bg-cream-soft {
+  background-color: #F4EFE6;
+}
+
+/* Devanagari typography refinement */
+.font-devanagari {
+  font-family: 'Noto Sans Devanagari', 'Mukta', sans-serif;
+}
+
+.font-mukta {
+  font-family: 'Mukta', 'Noto Sans Devanagari', sans-serif;
+}
+
+.font-accent {
+  font-family: 'Marcellus', serif;
+}
+
+/* Subtle Indian corner pattern / border styling */
+.traditional-frame {
+  position: relative;
+}
+
+.traditional-frame::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  border: 1px solid rgba(197, 160, 89, 0.35);
+  pointer-events: none;
+  border-radius: inherit;
+}
